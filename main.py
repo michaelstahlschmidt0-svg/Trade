@@ -26,7 +26,7 @@ def get_tickers():
         "KGX.DE", "PUM.DE", "LEG.DE", "FRA.DE", "G1A.DE", "LHA.DE", "EVK.DE","TKA.DE", 
         "SDF.DE", "HLE.DE", "AFX.DE", "HOT.DE", "NDX1.DE", "JEN.DE", "AIXA.DE", "HBH.DE", "DUE.DE", 
         "EVT.DE", "BOSS.DE", "BC8.DE", "WAF.DE", "FPE3.DE", "FNTN.DE", "BVB.DE", "GXI.DE", "PAT.DE", 
-        "UTDI.DE", "1U1.DE", "SMHN.DE", "PBB.DE", "GFT.DE", "O2D.HM", "ETS.VI", "LXS.DE", 
+        "UTDI.DE", "1U1.DE", "SMHN.DE", "PBB.DE", "GFT.DE", "O2D.HM", "LXS.DE", 
         "JUN3.DE", "KRN.DE", "GBF.DE", "HDD.DE", "GLJ.DE", "PSM.DE", "NOEJ.DE", 
         
     ]
@@ -48,7 +48,7 @@ def get_tickers():
         "PCAR", "PKG", "PLTR", "PANW", "PH", "PAYX", "PAYC", "PYPL", "PEP", 
         "ON", "OKE", "ORCL", "OTIS", "PCG", "PNC", "PPG", "PPL", "PTC", 
         "NTRS", "NOC", "GEN", "NUE", "NVDA", "ORLY", "OXY", "ODFL", "OMC", 
-        "NFLX", "NEM", "NWSA", "NEE", "NKE", "NI", "NDSN", "NSC", 
+        "NFLX", "NEM", "ETSY", "NWSA", "NEE", "NKE", "NI", "NDSN", "NSC", 
         "MNST", "MCO", "MS", "MOS", "MSI", "NRG", "NVR", "NDAQ", "NTAP", 
         "MU", "MAA", "MRP", "MRNA", "MHK", "MOH", "TAP", "MDLZ", "MPWR", 
         "MCD", "MCK", "MELI", "MRK", "MET", "MTD", "MSFT", "MSTR", "MCHP", 
