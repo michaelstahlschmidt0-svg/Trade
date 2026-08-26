@@ -82,7 +82,7 @@ def get_tickers():
         "AZN", "TEAM", "ATO", "ADSK", "ADP", "AZO", "AVB", "AVY", "AXON", 
         "APA", "APO", "AAPL", "AMAT", "APP", "ADM", "ANET", "ARM", "AIZ", 
         "AMT", "AWK", "COR", "AMP", "AME", "AMGN", "APH", "ADI", "ELV", 
-        "ALL", "GOOG", "GOOG", "MO", "AMZN", "AEE", "AEP", "AXP", "AIG", 
+        "ALL", "GOOG", "MO", "AMZN", "AEE", "AEP", "AXP", "AIG", 
         "AMD", "A", "ABNB", "APD", "AKAM", "ALB", "ARE", "ALGN", "LNT", 
         "AFL", "AES", "T", "ABT", "ABBV", "ADBE"
         
@@ -127,11 +127,16 @@ def run_sentinel():
                f"🔗 [Chart & News (TV)](https://de.tradingview.com/symbols/{tv_ticker}/)")
         send_telegram_msg(msg)
 
+# Ticker-Namen bei Fehlern auflisten
+    failed_info = ""
+    if failed:
+        failed_info = f"\n⚠️ *Fehlerhafte Symbole:* {', '.join(failed)}"
+
     summary = (f"✅ *Sentinel Scan beendet*\n"
                f"🔢 Geprüft: {len(all_tickers)}\n"
-               f"❌ Fehler: {len(failed)}\n"
+               f"❌ Fehler: {len(failed)}{failed_info}\n"
                f"🎯 Signale: {len(signals)}")
-    send_telegram_msg(summary)
+    send_telegram_msg(summary)    
 
 if __name__ == "__main__":
     run_sentinel()
