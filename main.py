@@ -66,7 +66,7 @@ def get_tickers():
         "FISV", "FE", "F", "FTNT", "FTV", "FOXA", "BEN", "FCX", 
         "FDS", "FICO", "FAST", "FRT", "FDX", "FFIV", "FIS", "FITB", "FSLR", 
         "ESS", "EVRG", "ES", "EXC", "EXPE", "EXPD", "EXR", "XOM", "META", 
-        "EA", "EMR", "ENPH", "ETR", "EPAM", "EFX", "EQIX", "VMRK", "ERIE", 
+        "EMR", "ENPH", "ETR", "EPAM", "EFX", "EQIX", "VMRK", "ERIE", 
         "DUK", "DD", "EOG", "EQT", "EMN", "EBAY", "ECL", "EIX", "EW", 
         "DLR", "DIS", "DG", "DLTR", "D", "DPZ", "DASH", "DOV", "DOW", 
         "DDOG", "DVA", "DECK", "DE", "DELL", "DAL", "DVN", "DXCM", "FANG", 
