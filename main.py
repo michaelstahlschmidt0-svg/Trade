@@ -33,7 +33,7 @@ def get_tickers():
     us_list = [
         "WYNN", "XEL", "XYL", "YUM", "ZBRA", "ZBH", "ZTS", "ZS", "ASML", 
         "WAT", "WFC", "WELL", "WST", "WDC", "WY", "WMB", "WSM", "WDAY", 
-        "VICI", "V", "VST", "VMC", "WEC", "WAB", "WMT", "WBD", "WM", 
+        "VICI", "V", "VST", "VMC", "WEC", "WAB", "WMT", "WM", 
         "UHS", "VLO", "VTR", "VLTO", "VRSN", "VZ", "VRSK", "VRTX", "VTRS", 
         "UDR", "USB", "UBER", "ULTA", "UNP", "UAL", "UPS", "URI", "UNH", 
         "TMO", "MMM", "TSCO", "TDG", "TRV", "TRMB", "TFC", "TYL", "TSN", 
@@ -79,7 +79,7 @@ def get_tickers():
         "BR", "AVGO", "BRO", "BF-B", "BLDR", "CBOE", "CBRE", "CDW", "CF", 
         "BIIB", "TECH", "BX", "BLK", "BA", "BKNG", "BXP", "BSX", "BMY", 
         "BKR", "BALL", "BAC", "BNY", "BAX", "BDX", "WRB", "BRK-B", "BBY", 
-        "AZN", "TEAM", "ATO", "ADSK", "ADP", "AZO", "AVB", "AVY", "AXON", 
+        "AZN", "TEAM", "ATO", "ADSK", "ADP", "AZO", "AVY", "AXON", 
         "APA", "APO", "AAPL", "AMAT", "APP", "ADM", "ANET", "ARM", "AIZ", 
         "AMT", "AWK", "COR", "AMP", "AME", "AMGN", "APH", "ADI", "ELV", 
         "ALL", "GOOG", "MO", "AMZN", "AEE", "AEP", "AXP", "AIG", 
