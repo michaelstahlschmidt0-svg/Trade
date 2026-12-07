@@ -77,14 +77,14 @@ def get_tickers():
         "CPT", "CPB", "COF", "CAH", "KMX", "CARR", "CAT", "CNC", "CNP", 
         "CHRW", "CI", "CME", "CMS", "CSX", "CVS", "CDNS", "CZR", 
         "BR", "AVGO", "BRO", "BF-B", "BLDR", "CBOE", "CBRE", "CDW", "CF", 
-        "BIIB", "TECH", "BX", "BLK", "BA", "BKNG", "BXP", "BSX", "BMY", 
+        "BIIB", "BX", "BLK", "BA", "BKNG", "BXP", "BSX", "BMY", 
         "BKR", "BALL", "BAC", "BNY", "BAX", "BDX", "WRB", "BRK-B", "BBY", 
         "AZN", "TEAM", "ATO", "ADSK", "ADP", "AZO", "AVY", "AXON", 
         "APA", "APO", "AAPL", "AMAT", "APP", "ADM", "ANET", "ARM", "AIZ", 
         "AMT", "AWK", "COR", "AMP", "AME", "AMGN", "APH", "ADI", "ELV", 
         "ALL", "GOOG", "MO", "AMZN", "AEE", "AEP", "AXP", "AIG", 
         "AMD", "A", "ABNB", "APD", "AKAM", "ALB", "ARE", "ALGN", "LNT", 
-        "AFL", "AES", "T", "ABT", "ABBV", "ADBE"
+        "AFL", "T", "ABT", "ABBV", "ADBE"
         
     ]
     return list(set(de_list + us_list))
